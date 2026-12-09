@@ -1,0 +1,38 @@
+C1 - 30pF
+C2 - 100pF
+C3 - 20nF
+C4 - 30nF
+C5 - 50nF
+C[6-37]- 0.1uF
+C[38-39]- 1uF
+C[40-42] - 4.7uF
+C[43-51] - 10uF
+C52 - 100pF
+R1 - 0.4
+R2 - 5.1
+R3 - 12
+R[4-27] - 33
+R[28-30] - 240
+R[31-33] - 1k
+R34 - 2k
+R[35-38] - 5.1k
+R39 - 10k
+R40 - 150k
+R41 - 180k
+R42 - 400k
+R43 - 470k
+R44 - 500k
+R45 - 730k
+L[1-4] - uH
+D1 - 1SMA5931BT3G-MS
+D2 - MBR0540
+U1 - AllWinner h616
+U2 - Ram lpddr4x 32Gb
+U3 - 3GB EMMc nand flash
+U4 - TI TFP401PZP
+U5 - RTL8211F(I)-CG
+U6 - FAN5333BSX
+U[7-9] - TI TPS62200DBVT
+U10 - tp4056
+U11 - DW01
+U12 - f28205A
